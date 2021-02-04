@@ -2,19 +2,24 @@
 
 ## Step 1 - Clone the Repo
 
-```$ git clone https://github.com/aahmed/spack.git```
-```$ cd spack/bin```
+```
+$ git clone https://github.com/aahmed/spack.git
+$ cd spack/bin
+```
 
 ## Step 2 - Customize compiler path
 Add this override to  “~/.spack/packages.yaml”
-`packages:`
-  `apple-libuuid:`
-    `buildable: false`
-    `externals:`
-    `# Apple bundles libuuid in libsystem_c version 1353.100.2,`
-    `# although the version number used here isn't critical`
-    `- spec: apple-libuuid@1353.100.2`
-      `prefix: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk`
+
+```
+packages:
+  apple-libuuid:
+    buildable: false
+    externals:
+    # Apple bundles libuuid in libsystem_c version 1353.100.2,
+    # although the version number used here isn't critical
+    - spec: apple-libuuid@1353.100.2
+      prefix: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+```
 
 ## Step 3 - Build wheel files, eg:
 
