@@ -1,4 +1,4 @@
-# This document describes using this custom spack fork to build pulsar/cpp client libs for a variety of python versions on osx.
+# This document describes using this custom spack fork to build pulsar python client wheel for a variety of python versions on osx.
 
 ## Step 1 - Clone the Repo
 
