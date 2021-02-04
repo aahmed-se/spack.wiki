@@ -2,8 +2,8 @@
 
 ## Step 1 - Clone the Repo
 
-`$ git clone https://github.com/aahmed/spack.git`
-`$ cd spack/bin`
+```$ git clone https://github.com/aahmed/spack.git```
+```$ cd spack/bin```
 
 ## Step 2 - Customize compiler path
 Add this override to  “~/.spack/packages.yaml”
