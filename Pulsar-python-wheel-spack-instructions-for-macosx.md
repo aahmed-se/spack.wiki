@@ -3,7 +3,7 @@
 ### Step 1 - Clone the Repo
 
 ```
-$ git clone https://github.com/aahmed/spack.git
+$ git clone https://github.com/aahmed-se/spack.git
 $ cd spack/bin
 ```
 
