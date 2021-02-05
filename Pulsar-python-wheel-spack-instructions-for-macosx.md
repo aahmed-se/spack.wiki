@@ -4,6 +4,7 @@
 
 ```
 $ git clone https://github.com/aahmed-se/spack.git
+$ ./share/spack/setup-env.sh
 $ cd spack/bin
 ```
 
@@ -26,7 +27,7 @@ packages:
 ```
 spack install libpulsar+python ^python@3.9.1
 spack install libpulsar+python ^python@3.8.7
-spack install libpulsar+python ^python@3.7.1
+spack install libpulsar+python ^python@3.7.9
 ```
 
 Spack is a hermetic package manager it will build all dependencies from scratch.
